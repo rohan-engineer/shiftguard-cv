@@ -1,0 +1,56 @@
+{
+  "test_samples": 450,
+  "specs": [
+    "Clean",
+    "1px Shift Right",
+    "1px Shift Left",
+    "Gaussian Blur",
+    "Center Cutout",
+    "Sensor Noise",
+    "Low Contrast"
+  ],
+  "matrix": {
+    "LogReg (Clean Only)": {
+      "Clean": 0.9622,
+      "1px Shift Right": 0.4089,
+      "1px Shift Left": 0.4222,
+      "Gaussian Blur": 0.8689,
+      "Center Cutout": 0.5711,
+      "Sensor Noise": 0.9222,
+      "Low Contrast": 0.8356,
+      "Mean Perturbed": 0.6715
+    },
+    "MLP (Clean Only)": {
+      "Clean": 0.9844,
+      "1px Shift Right": 0.4489,
+      "1px Shift Left": 0.4178,
+      "Gaussian Blur": 0.88,
+      "Center Cutout": 0.5978,
+      "Sensor Noise": 0.9222,
+      "Low Contrast": 0.7444,
+      "Mean Perturbed": 0.6685
+    },
+    "MLP (ShiftGuard Augmented)": {
+      "Clean": 0.9756,
+      "1px Shift Right": 0.9667,
+      "1px Shift Left": 0.9622,
+      "Gaussian Blur": 0.9644,
+      "Center Cutout": 0.6844,
+      "Sensor Noise": 0.9422,
+      "Low Contrast": 0.9778,
+      "Mean Perturbed": 0.9163
+    },
+    "HistGB (ShiftGuard Augmented)": {
+      "Clean": 0.9711,
+      "1px Shift Right": 0.9689,
+      "1px Shift Left": 0.9689,
+      "Gaussian Blur": 0.9644,
+      "Center Cutout": 0.7156,
+      "Sensor Noise": 0.9444,
+      "Low Contrast": 0.9644,
+      "Mean Perturbed": 0.9211
+    }
+  },
+  "sample_digit_index": 0,
+  "sample_digit_label": 1
+}
